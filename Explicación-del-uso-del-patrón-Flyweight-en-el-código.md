@@ -4,7 +4,13 @@
 
 El patrón de diseño Flyweight se utiliza cuando una aplicación necesita crear una gran cantidad de objetos que comparten información común. Su objetivo es reducir el consumo de memoria compartiendo el estado que es igual para muchos objetos y separándolo del estado que es diferente para cada uno.
 
-En este proyecto se simula un ejército de 1000000 Gunters del Rey Helado ya que con esta cantidad es mas evidente la diferencia en el consumo de memoria. ya que solo hay dos combinaciones posibles de información compartida (con o sin sombrero), el patrón Flyweight permite reutilizar esos objetos en lugar de crear uno nuevo para cada pingüino.
+En este proyecto se simula un ejército de 1000000 Gunters del Rey Helado ya que con esta cantidad es mas evidente la diferencia en el consumo de memoria, en caso que se requiera simular unicamente los 100000 Gunters iniciales que se piden en el ejercicio seguir los siguientes pasos: 
+1. Dirigirse al archivo Main,java.
+2. Ubicar la linea que dice **private static final int TOTAL_GUNTERS = 1000000;** ubicada justo despues de declarar la clase main.
+3. Modificar el numero 1000000 por el numero deseado.
+4. Ejecutar nuevamente el proyecto.
+
+Ya que solo hay dos combinaciones posibles de información compartida (con o sin sombrero), el patrón Flyweight permite reutilizar esos objetos en lugar de crear uno nuevo para cada pingüino.
 
 ## Identificación del estado intrínseco y extrínseco
 
