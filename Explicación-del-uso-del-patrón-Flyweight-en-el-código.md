@@ -68,7 +68,7 @@ En la versión sin Flyweight se crean 1000000 objetos `GunterCompleto`, y cada u
 
 Por esta razón la implementación con Flyweight requiere menos objetos que contienen información repetida y reduce el consumo de memoria.
 
-Para ver los resultados obtenidos en el consumo de memoria, dirigirse a la pagina de resultados de la wiki.
+Para ver los resultados obtenidos en el consumo de memoria, dirigirse a la pagina de [resultados](https://github.com/Sharon-Castilla/Flyweight-Pattern/wiki/Resultados) de la wiki.
 
 ## Beneficios obtenidos
 
